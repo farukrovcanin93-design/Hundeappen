@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Hundeappen",
+    "slug": "hundeappen",
+    "scheme": "hundeappen",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
